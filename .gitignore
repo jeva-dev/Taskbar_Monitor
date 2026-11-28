@@ -1,0 +1,12 @@
+# Build output (attach the exe to a GitHub Release instead of committing it)
+dist/
+*.exe
+*.pdb
+
+# Editor / OS clutter
+.vs/
+.vscode/
+*.suo
+*.user
+Thumbs.db
+desktop.ini
